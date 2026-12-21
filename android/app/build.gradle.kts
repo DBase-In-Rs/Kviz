@@ -77,7 +77,7 @@ kotlin {
 }
 
 dependencies {
-    implementation("com.google.android.play:integrity:1.6.0")
+    implementation("com.google.android.play:integrity:1.7.0")
     implementation("com.google.android.gms:play-services-games-v2:22.1.0")
 }
 
