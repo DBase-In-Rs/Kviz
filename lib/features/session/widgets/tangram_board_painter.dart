@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Paints a 7-piece tangram square silhouette with internal cut lines.
 /// Used in practice preview cards to show the tangram figure outline.

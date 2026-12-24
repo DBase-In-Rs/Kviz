@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A small coloured badge showing puzzle difficulty (lako/srednje/teško).
 class DifficultyBadge extends StatelessWidget {

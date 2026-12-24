@@ -3,7 +3,7 @@ import 'dart:async';
 import 'package:firebase_messaging/firebase_messaging.dart';
 import 'package:flutter/foundation.dart'
     show defaultTargetPlatform, kIsWeb, TargetPlatform;
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'auth_models.dart';
@@ -45,6 +45,7 @@ class PushNotificationService {
     }
 
     await _tokenRefreshSub?.cancel();
+    // ignore: deprecated_member_use
     _tokenRefreshSub = messaging.onTokenRefresh.listen((newToken) {
       _registerToken(
         api: api,
@@ -106,6 +107,8 @@ class PushNotificationService {
     }
   }
 
+  // Backend salje push na FCM token. Zamena register()/onRegistered vraca FID,
+  // pa prelazak trazi istovremenu izmenu na serveru.
   Future<String?> _getToken(FirebaseMessaging messaging) {
     if (kIsWeb) {
       const vapidKey = String.fromEnvironment('KVIZ_FIREBASE_VAPID_KEY');
@@ -113,9 +116,11 @@ class PushNotificationService {
         return Future<String?>.value(null);
       }
 
+      // ignore: deprecated_member_use
       return messaging.getToken(vapidKey: vapidKey);
     }
 
+    // ignore: deprecated_member_use
     return messaging.getToken();
   }
 

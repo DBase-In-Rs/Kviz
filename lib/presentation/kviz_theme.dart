@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 extension KvizThemeColors on BuildContext {
   Color get pageBg => Theme.of(this).scaffoldBackgroundColor;
