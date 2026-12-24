@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../data/remote/achievement_sync_service.dart';
 import '../../data/remote/api_client.dart';

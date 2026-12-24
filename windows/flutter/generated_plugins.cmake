@@ -3,8 +3,8 @@
 #
 
 list(APPEND FLUTTER_PLUGIN_LIST
-  firebase_app_check
   firebase_core
+  firebase_app_check
   flutter_secure_storage_windows
   url_launcher_windows
 )

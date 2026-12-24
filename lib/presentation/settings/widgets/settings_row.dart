@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../kviz_theme.dart';
 import 'settings_panel.dart';
 import 'settings_choice_grid.dart';

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class SettingsChoiceGrid extends StatelessWidget {
   const SettingsChoiceGrid({super.key, required this.children});

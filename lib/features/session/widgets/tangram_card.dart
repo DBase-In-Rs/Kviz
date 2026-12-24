@@ -1,5 +1,5 @@
 import 'dart:math' as math;
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import '../../../shared/utils.dart';
 import '../../../domain/entities.dart';
 import 'difficulty_badge.dart';

@@ -2,7 +2,7 @@ import 'dart:async';
 
 import 'package:firebase_analytics/firebase_analytics.dart';
 import 'package:flutter/foundation.dart' show debugPrint, kDebugMode;
-import 'package:flutter/material.dart' show NavigatorObserver;
+import 'package:flutter/widgets.dart' show NavigatorObserver;
 
 class KvizAnalytics {
   KvizAnalytics._();
